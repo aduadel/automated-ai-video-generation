@@ -6,6 +6,8 @@ Built for performance, scalability, and maintainability using Node.js, FFmpeg, O
 
 ---
 
+![Project cover](assets/portfolio-cover.png)
+
 ## Summary
 
 This repository contains sanitized, production-inspired code samples extracted from a larger internal system that fully automates video creation and publishing workflows.
@@ -35,6 +37,7 @@ This repository is intended to showcase engineering patterns, architecture, and 
 
 Backend
 
+- TypeScript
 - Node.js
 - FFmpeg
 - OpenAI API (text, speech – sanitized usage)
@@ -54,7 +57,7 @@ Infrastructure
 ## System Architecture
 
 ```text
-Pipeline-Oriented Backend (Node.js)
+Pipeline-Oriented Backend
 │
 ├── Pipelines
 │   ├── Script generation
