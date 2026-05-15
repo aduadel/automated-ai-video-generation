@@ -4,9 +4,9 @@ A backend-driven automation system designed to generate, render, and publish AI-
 
 Built for performance, scalability, and maintainability using Node.js, FFmpeg, OpenAI APIs, YouTube API, and Linux-based execution environments.
 
----
+## ![Project cover](assets/portfolio-cover.png)
 
-![Project cover](assets/portfolio-cover.png)
+---
 
 ## Summary
 
