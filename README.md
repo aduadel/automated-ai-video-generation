@@ -136,7 +136,7 @@ This repository intentionally excludes all sensitive or proprietary material:
 
 ## About
 
-This system was fully designed and implemented as part of a real production automation platform responsible for generating and publishing AI-based video content at scale.
+This system was fully designed and implemented as part of a real production automation platform responsible for generating and publishing AI-based video content at scale with zero human intervention.
 
 Only sanitized samples are published here.
 
